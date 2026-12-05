@@ -1,0 +1,5 @@
+Mode,Pull_In_Frequency_Hz
+Full_Step,1000
+Half_Step,2000
+1_4_Step,4000
+1_8_Step,8000
